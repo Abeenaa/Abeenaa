@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Hey there! I'm Abenezer Endalew</h1>
-  <h2>Backend-Heavy Full-Stack Developer | ML Enthusiast</h2>
+  <h2>Backend-Focused Full-Stack Engineer | ML Enthusiast</h2>
   <p>Building  robust, scalable systems and AI-powered solutions</p>
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abenezer-endalew-b36022364)
@@ -13,13 +13,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Backend-Heavy Full-Stack Developer** with a passion for building robust, scalable systems and AI-powered solutions. I specialize in designing secure APIs, database architecture, and integrating machine learning models into production systems.
+I'm a **Backend-Focused Full-Stack Engineer** with a passion for building robust, scalable systems and AI-powered solutions. I specialize in designing secure APIs, database architecture, and integrating machine learning models into production systems.
 
 My expertise spans FastAPI, Node.js, PostgreSQL, and modern backend practices. I believe in clean, efficient code and architecting systems that scale. Whether it's designing fault-tolerant microservices, implementing authentication systems, building AI pipelines, or optimizing database queries, I'm driven by creating backend solutions that power intelligent applications.
 
-- 🌱 Always learning and pushing boundaries
-- 📍 Based in Addis Ababa, Ethiopia
-- 🎓 BSc Software Engineering & Management (Haramaya University)
+-  Always learning and pushing boundaries
+-  Based in Addis Ababa, Ethiopia
+-  BSc Software Engineering & Management (Haramaya University)
 
 ---
 
