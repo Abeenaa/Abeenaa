@@ -1,89 +1,98 @@
-<div align="center">
-  <h1>👋 Hey there! I'm Abenezer Endalew</h1>
-  <h2>Backend-Focused Full-Stack Engineer | ML Enthusiast</h2>
-  <p>Building  robust, scalable systems and AI-powered solutions</p>
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abenezer-endalew-b36022364)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://abenezer-endalew-portifolio.vercel.app/)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abeneendalew@gmail.com)
+ <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=700&lines=HEY+THERE!+I'M+ABENEZER+ENDALew;BACKEND-FOCUSED+FULL-STACK+ENGINEER;ML+ENTHUSIAST" alt="Animated introduction" />
+
+<h2>Backend-Focused Full-Stack Engineer | ML Enthusiast</h2>
+
+<p>Building robust, scalable systems and AI-powered solutions</p>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/abenezer-endalew-b36022364)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000)](https://abenezer-endalew-portifolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:abeneendalew@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">01 // ABOUT ME</h2>
 
 I'm a **Backend-Focused Full-Stack Engineer** with a passion for building robust, scalable systems and AI-powered solutions. I specialize in designing secure APIs, database architecture, and integrating machine learning models into production systems.
 
 My expertise spans FastAPI, Node.js, PostgreSQL, and modern backend practices. I believe in clean, efficient code and architecting systems that scale. Whether it's designing fault-tolerant microservices, implementing authentication systems, building AI pipelines, or optimizing database queries, I'm driven by creating backend solutions that power intelligent applications.
 
--  Always learning and pushing boundaries
--  Based in Addis Ababa, Ethiopia
--  BSc Software Engineering & Management (Haramaya University)
+- Always learning and pushing boundaries
+- Based in Addis Ababa, Ethiopia
+- BSc Software Engineering & Management (Haramaya University)
 
 ---
 
-## 🛠️ Tech Stack
+<h2 align="center">02 // TECH STACK</h2>
 
-**Languages:**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+**Languages:**
 
-**Frontend:**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FFFFFF?style=for-the-badge&logo=python&logoColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFFFFF?style=for-the-badge&logo=javascript&logoColor=000000)
+![PHP](https://img.shields.io/badge/PHP-FFFFFF?style=for-the-badge&logo=php&logoColor=000000)
 
-**Backend:**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+**Frontend:**
 
-**Databases:**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![React](https://img.shields.io/badge/React-FFFFFF?style=for-the-badge&logo=react&logoColor=000000)
+![Next.js](https://img.shields.io/badge/Next.js-FFFFFF?style=for-the-badge&logo=next.js&logoColor=000000)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-FFFFFF?style=for-the-badge&logo=tailwind-css&logoColor=000000)
+![Vite](https://img.shields.io/badge/Vite-FFFFFF?style=for-the-badge&logo=vite&logoColor=000000)
 
-**Tools & ORM:**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+**Backend:**
 
-**Machine Learning:**  
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-FFFFFF?style=for-the-badge&logo=fastapi&logoColor=000000)
+![Node.js](https://img.shields.io/badge/Node.js-FFFFFF?style=for-the-badge&logo=node.js&logoColor=000000)
+![Express](https://img.shields.io/badge/Express-FFFFFF?style=for-the-badge&logo=express&logoColor=000000)
+![Flask](https://img.shields.io/badge/Flask-FFFFFF?style=for-the-badge&logo=flask&logoColor=000000)
+
+**Databases:**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FFFFFF?style=for-the-badge&logo=postgresql&logoColor=000000)
+![MySQL](https://img.shields.io/badge/MySQL-FFFFFF?style=for-the-badge&logo=mysql&logoColor=000000)
+![MongoDB](https://img.shields.io/badge/MongoDB-FFFFFF?style=for-the-badge&logo=mongodb&logoColor=000000)
+![Firebase](https://img.shields.io/badge/Firebase-FFFFFF?style=for-the-badge&logo=firebase&logoColor=000000)
+![Supabase](https://img.shields.io/badge/Supabase-FFFFFF?style=for-the-badge&logo=supabase&logoColor=000000)
+
+**Tools & ORM:**
+
+![Git](https://img.shields.io/badge/Git-FFFFFF?style=for-the-badge&logo=git&logoColor=000000)
+![Docker](https://img.shields.io/badge/Docker-FFFFFF?style=for-the-badge&logo=docker&logoColor=000000)
+![GitHub](https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000)
+![Prisma](https://img.shields.io/badge/Prisma-FFFFFF?style=for-the-badge&logo=prisma&logoColor=000000)
+![Vercel](https://img.shields.io/badge/Vercel-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000)
+
+**Machine Learning:**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-FFFFFF?style=for-the-badge&logo=scikit-learn&logoColor=000000)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FFFFFF?style=for-the-badge&logo=tensorflow&logoColor=000000)
+![Pandas](https://img.shields.io/badge/Pandas-FFFFFF?style=for-the-badge&logo=pandas&logoColor=000000)
+![NumPy](https://img.shields.io/badge/NumPy-FFFFFF?style=for-the-badge&logo=numpy&logoColor=000000)
 
 ---
 
-## 📊 GitHub Stats
+<h2 align="center">03 // GITHUB STATS</h2>
 
 <div align="center">
 
-![Abenezer's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abeenaa&show_icons=true&theme=tokyonight&hide_border=true)
+![Abenezer's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abeenaa&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abeenaa&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abeenaa&layout=compact&theme=dark&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Abeenaa&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Abeenaa&theme=dark&hide_border=true&background=000000&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF)
 
 </div>
 
 ---
 
-## 📞 Get In Touch
+<h2 align="center">04 // GET IN TOUCH</h2>
 
 <div align="center">
 
 | Contact | Details |
-|---------|---------|
+|:---|:---|
 | **Email** | abeneendalew@gmail.com |
 | **Phone** | +251 903 730 174 |
 | **LinkedIn** | [Abenezer Endalew](https://www.linkedin.com/in/abenezer-endalew-b36022364) |
@@ -96,8 +105,10 @@ My expertise spans FastAPI, Node.js, PostgreSQL, and modern backend practices. I
 
 <div align="center">
 
-![Visitors](https://komarev.com/ghpvc/?username=Abeenaa&color=0366d6&style=flat)
+<img src="https://komarev.com/ghpvc/?username=Abeenaa&color=FFFFFF&style=flat&label=PROFILE+VIEWS" alt="Profile Views" />
 
-**Thanks for visiting my profile! 🙌**
+<h3>THANKS FOR VISITING MY PROFILE!</h3>
+
+<sub>BUILD • LEARN • CREATE</sub>
 
 </div>
