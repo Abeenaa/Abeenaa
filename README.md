@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=700&lines=HEY+THERE!+I'M+ABENEZER+ENDALew;BACKEND-FOCUSED+FULL-STACK+ENGINEER;ML+ENTHUSIAST" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=28&duration=3000&pause=1000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=700&lines=HEY+THERE!+I'M+ABENEZER+ENDALEW;BACKEND-FOCUSED+FULL-STACK+ENGINEER;ML+ENTHUSIAST" alt="Animated introduction" />
 
 <h2>Backend-Focused Full-Stack Engineer | ML Enthusiast</h2>
 
